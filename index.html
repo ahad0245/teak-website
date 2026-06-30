@@ -1,0 +1,434 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEAK Capital, Inc | Strategic Capital Advisory</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" href="teaklogo.png" type="image/png">
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-zinc-950/90 backdrop-blur-md z-50 border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between relative">
+            <!-- Brand / Logo -->
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="logo.png" alt="TEAK Capital logo" class="h-20 md:h-28 w-auto object-contain">
+            </a>
+            <!-- Mobile menu toggle -->
+            <button id="nav-toggle" class="md:hidden text-zinc-200 hover:text-amber-400 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+            <!-- Desktop navigation -->
+            <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:items-center gap-4 md:gap-10 text-sm font-medium">
+                <a href="#about" class="nav-link">About</a>
+                <details class="nav-services">
+                    <summary class="nav-link">Services <i class="fa-solid fa-chevron-down text-[0.7rem]"></i></summary>
+                    <div class="nav-dropdown-menu">
+                        <a href="monetization.html">Monetization</a>
+                        <a href="project-financing.html">Project Financing</a>
+                        <a href="credit-enhancement-engineering.html">Credit Enhancement</a>
+                    </div>
+                </details>
+                <a href="#approach" class="nav-link">Approach</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex flex-col items-center justify-center pt-52 pb-16">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <p class="text-amber-400 tracking-[4px] text-sm font-medium mb-4">LAS VEGAS, NEVADA • EST. 2015</p>
+            <h1 class="hero-title heading-font text-6xl md:text-7xl font-bold tracking-tight leading-tight mb-6">
+                Capital Strategy for Complex Opportunities
+            </h1>
+            <p class="hero-copy text-xl md:text-1xl text-zinc-300 mb-10">
+                TEAK Capital, Inc supports clients navigating sophisticated financing, strategic transactions, and investor-facing initiatives. We bring structure, discretion, and disciplined execution to opportunities that require more than a standard financial approach.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 sm:gap-6 justify-center mb-14 sm:mb-14">
+                <a href="#services" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/30 px-10 py-4 rounded-2xl text-lg font-semibold backdrop-blur-sm transition-all flex items-center justify-center gap-3 group fntst-mob">
+                    Our Services
+                    <i class="fa-solid fa-arrow-right group-active:translate-x-1 transition"></i>
+                </a>
+                <a href="#contact" class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-zinc-950 px-10 py-4 rounded-2xl text-lg font-semibold transition-all flex items-center justify-center fntst-mob">
+                    Connect With Us
+                </a>
+            </div>
+        </div>
+        <div class="flex flex-col items-center">
+            <div class="text-xs tracking-widest mb-3 opacity-70">SCROLL TO EXPLORE</div>
+            <i class="fa-solid fa-chevron-down animate-bounce text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="scroll-section py-14 border-b border-zinc-800 about-bg">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-16">
+                <div class="md:col-span-5">
+                    <div class="sticky top-28">
+                        <span class="text-amber-400 text-sm tracking-widest txt-cntt">ABOUT TEAK</span>
+                        <h2 class="heading-font section-title text-5xl font-semibold tracking-tight mt-3 leading-none txt-cntt">Strategic Capital Advisory</h2>
+                        <div class="h-1 w-24 bg-amber-400 mt-8 txt-cntt"></div>
+                    </div>
+                </div>
+                <div class="md:col-span-7 space-y-8 text-lg leading-relaxed text-zinc-300 txt-cntt">
+                    <p>TEAK Capital, Inc is a strategic capital advisory firm helping clients navigate complex financing, transaction, and investor-facing opportunities.</p>
+                    <p>We bridge the gap between sophisticated capital requirements and the markets that fund them through disciplined preparation, structured execution, and trusted support.</p>
+                    <p>Headquartered in Las Vegas, Nevada, TEAK Capital works globally, bringing clarity to opportunities and coordinating stakeholders to deliver credible, effective capital strategies.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 pt-6">
+                        <div>
+                            <div class="text-4xl font-semibold text-amber-400 mb-2">15+</div>
+                            <div class="uppercase tracking-widest text-xs">Markets Served</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-semibold text-amber-400 mb-2">20+</div>
+                            <div class="uppercase tracking-widest text-xs">Engagements</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-semibold text-amber-400 mb-2">3</div>
+                            <div class="uppercase tracking-widest text-xs">Continents</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-semibold text-amber-400 mb-2">25%</div>
+                            <div class="uppercase tracking-widest text-xs">LTV Improvement</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="scroll-section py-14 border-b border-zinc-800 services-bg">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <span class="text-amber-400 text-sm tracking-widest">OUR SERVICES</span>
+                <h2 class="heading-font section-title text-5xl font-semibold tracking-tight mt-3">How We Deliver Value</h2>
+            </div>
+            <div class="services-panel rounded-[2rem] p-6 md:p-10">
+                <!-- Tabs -->
+                <div class="tab-group mb-10 text-center">
+                    <button class="tab-button tab-active" data-tab="monetization">Monetization</button>
+                    <button class="tab-button tab-inactive" data-tab="project">Project Financing</button>
+                    <button class="tab-button tab-inactive" data-tab="credit">Credit Enhancement</button>
+                </div>
+                <!-- Tab Content -->
+                <div id="monetization" class="tab-content">
+                    <div class="grid lg:grid-cols-[1.2fr_0.8fr] gap-8 lg:gap-10 items-start">
+                        <div>
+                            <div class="service-lead mb-6">
+                                <div class="flex items-center txt-cntt gap-3 mb-4">
+                                    <span class="service-pill"><span class="text-amber-400">01</span> Monetization Solutions</span>
+                                </div>
+                                <p class="text-lg md:text-xl leading-relaxed text-zinc-200 max-w-3xl">
+                                    Unlock latent value and transform assets, contracts, or revenue streams into actionable capital. Our monetization solutions help clients structure transactions that convert future cash flows or illiquid holdings into immediate funding while preserving long-term value.
+                                </p>
+                            </div>
+                            <div class="grid gap-4">
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-layer-group"></i></span>
+                                    <p class="text-zinc-200">Asset monetization strategies for intellectual property, receivables, and hard assets</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                                    <p class="text-zinc-200">Revenue participation and royalty financing structures</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-chart-line"></i></span>
+                                    <p class="text-zinc-200">Tailored solutions to align cash flow timing with capital needs</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-highlight">
+                            <div class="text-amber-400 uppercase tracking-[0.25em] text-xs mb-4">Best Fit</div>
+                            <h4 class="heading-font text-3xl font-semibold mb-4">When value is present, but liquidity is trapped.</h4>
+                            <p class="text-zinc-300 leading-relaxed">
+                                We help convert future economics into present-day capital with a structure that is understandable, defensible, and aligned to the underlying asset or revenue profile.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a class="view-more-btn" href="monetization.html">
+                            <span>View More</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+                <div id="project" class="tab-content hidden">
+                    <div class="grid lg:grid-cols-[1.2fr_0.8fr] gap-8 lg:gap-10 items-start">
+                        <div>
+                            <div class="service-lead mb-6">
+                                <div class="flex items-center gap-3 mb-4 txt-cntt">
+                                    <span class="service-pill"><span class="text-amber-400">02</span> Project Financing</span>
+                                </div>
+                                <p class="text-lg md:text-xl leading-relaxed text-zinc-200 max-w-3xl">
+                                    We provide comprehensive project financing expertise for infrastructure, real estate, energy, and growth initiatives. Our team structures financing packages that align with project lifecycles, risk profiles, and stakeholder objectives.
+                                </p>
+                            </div>
+                            <div class="grid gap-4">
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-helmet-safety"></i></span>
+                                    <p class="text-zinc-200">Development and construction finance for large-scale projects</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-handshake"></i></span>
+                                    <p class="text-zinc-200">Public-private partnership advisory and structuring</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-route"></i></span>
+                                    <p class="text-zinc-200">Phased financing strategies linked to project milestones</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-highlight">
+                            <div class="text-amber-400 uppercase tracking-[0.25em] text-xs mb-4">Execution Focus</div>
+                            <h4 class="heading-font text-3xl font-semibold mb-4">Capital that matches the build path.</h4>
+                            <p class="text-zinc-300 leading-relaxed">
+                                We structure capital around timeline, risk allocation, and sponsor readiness so the financing supports progress instead of slowing it down.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a class="view-more-btn" href="project-financing.html">
+                            <span>View More</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+                <div id="credit" class="tab-content hidden">
+                    <div class="grid lg:grid-cols-[1.2fr_0.8fr] gap-8 lg:gap-10 items-start">
+                        <div>
+                            <div class="service-lead mb-6">
+                                <div class="flex items-center gap-3 mb-4 txt-cntt">
+                                    <span class="service-pill"><span class="text-amber-400">03</span> Credit Enhancement</span>
+                                </div>
+                                <p class="text-lg md:text-xl leading-relaxed text-zinc-200 max-w-3xl">
+                                    Credit Enhancement Engineering is a specialized financial structuring discipline focused on systematically improving the credit quality, risk allocation, and capital efficiency of debt instruments and structured finance transactions. It employs legal, financial, and contractual mechanisms to strengthen the credit profile of obligors or financial instruments, lowering financing costs and widening investor eligibility.
+                                </p>
+                            </div>
+                            <h4 class="heading-font text-2xl font-semibold mt-4 mb-4">Key Mechanisms</h4>
+                            <div class="grid gap-4">
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                                    <p class="text-zinc-200"><strong>Overcollateralization:</strong> Issuing debt backed by assets exceeding the principal to create a loss buffer.</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-layer-group"></i></span>
+                                    <p class="text-zinc-200"><strong>Subordination (Tranching):</strong> Dividing obligations into senior, mezzanine, and junior tranches to allocate risk and payment priority.</p>
+                                </div>
+                                <div class="service-list-item">
+                                    <span class="service-icon"><i class="fa-solid fa-vault"></i></span>
+                                    <p class="text-zinc-200"><strong>Reserve Accounts:</strong> Establishing debt service reserve and liquidity accounts to support timely payments.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-highlight">
+                            <div class="text-amber-400 uppercase tracking-[0.25em] text-xs mb-4">Strategic Value</div>
+                            <h4 class="heading-font text-3xl font-semibold mb-4">Stronger credit, broader access.</h4>
+                            <p class="text-zinc-300 leading-relaxed">
+                                The goal is not just protection. It is to improve pricing, widen investor eligibility, and create a cleaner risk profile for the transaction.
+                            </p>
+                            <div class="mt-6 grid gap-3 text-sm text-zinc-300">
+                                <div class="service-pill justify-center">Lower cost of capital</div>
+                                <div class="service-pill justify-center">Enhanced liquidity</div>
+                                <div class="service-pill justify-center">Optimized risk allocation</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a class="view-more-btn" href="credit-enhancement-engineering.html">
+                            <span>View More</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section id="approach" class="scroll-section py-14 border-b border-zinc-800 approach-bg">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-amber-400 text-sm tracking-widest">OUR APPROACH</span>
+                <h2 class="heading-font text-5xl font-semibold tracking-tight mt-3">How We Work</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-amber-400/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-eye text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Understand</h3>
+                    <p class="text-zinc-400">Review objectives, business model, asset profile, capital requirement, timeline, and existing documentation.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-amber-400/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-magnifying-glass text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Identify Gaps</h3>
+                    <p class="text-zinc-400">Determine what is missing or weak before the opportunity is presented to serious stakeholders.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-amber-400/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-layer-group text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Structure</h3>
+                    <p class="text-zinc-400">Organize the opportunity into a clear, credible, and commercially understandable format.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-amber-400/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-file-lines text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Prepare</h3>
+                    <p class="text-zinc-400">Develop documents, summaries, decks, and communications required for investor, lender, or partner discussions.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-amber-400/10 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-handshake text-2xl text-amber-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Support</h3>
+                    <p class="text-zinc-400">Assist with follow-up, coordination, process tracking, stakeholder communication, and next steps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Focus Areas Section -->
+    <section id="focus" class="scroll-section py-14 bg-zinc-900 border-b border-zinc-800 focus-bg">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 txt-cntt">
+                <div>
+                    <span class="text-amber-400 text-sm tracking-widest">OUR FOCUS</span>
+                    <h2 class="heading-font section-title text-5xl font-semibold tracking-tight mt-3">Focus Areas</h2>
+                </div>
+                <p class="mt-6 md:mt-0 text-zinc-400">TEAK Capital works across sectors where capital strategy, structure, and stakeholder readiness matter.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 card-hover txt-cntt">
+                    <div class="text-amber-400 text-sm mb-2 uppercase">Real Estate</div>
+                    <h3 class="text-2xl font-semibold mb-3">Real Estate & Asset-Backed</h3>
+                    <p class="text-zinc-400">Support for asset owners, developers, and sponsors preparing capital or partnership discussions.</p>
+                </div>
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 card-hover txt-cntt">
+                    <div class="text-amber-400 text-sm mb-2 uppercase">Infrastructure</div>
+                    <h3 class="text-2xl font-semibold mb-3">Infrastructure & Strategic Assets</h3>
+                    <p class="text-zinc-400">Support for opportunities involving long-term assets, project finance considerations, and institutional stakeholders.</p>
+                </div>
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 card-hover txt-cntt">
+                    <div class="text-amber-400 text-sm mb-2 uppercase">Growth</div>
+                    <h3 class="text-2xl font-semibold mb-3">Growth Companies</h3>
+                    <p class="text-zinc-400">Support for companies preparing to raise capital, reposition their opportunity, or engage strategic partners.</p>
+                </div>
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 card-hover txt-cntt">
+                    <div class="text-amber-400 text-sm mb-2 uppercase">Private</div>
+                    <h3 class="text-2xl font-semibold mb-3">Private Transactions</h3>
+                    <p class="text-zinc-400">Support for owners and sponsors managing confidential, complex, or non-standard capital situations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="scroll-section py-14 impact-bg">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                <div>
+                    <div class="text-6xl font-semibold text-amber-400 mb-4 fntst-mob1">15+</div>
+                    <div class="text-zinc-400">Markets Served</div>
+                </div>
+                <div>
+                    <div class="text-6xl font-semibold text-amber-400 mb-4 fntst-mob1">20+</div>
+                    <div class="text-zinc-400">Engagements Completed</div>
+                </div>
+                <div>
+                    <div class="text-6xl font-semibold text-amber-400 mb-4 fntst-mob1">3</div>
+                    <div class="text-zinc-400">Continents</div>
+                </div>
+                <div>
+                    <div class="text-6xl font-semibold text-amber-400 mb-4 fntst-mob1">25%</div>
+                    <div class="text-zinc-400">Average LTV Improvement</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="scroll-section py-14 bg-zinc-900 contact-bg">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                    <h2 class="heading-font text-5xl font-semibold tracking-tight">Connect With Us</h2>
+                <p class="text-xl text-zinc-400 mt-6 fntstpara">Ready to discuss your capital strategy? Use the form below to get started.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <div class="space-y-8 txt-cntt">
+                        <div>
+                            <div class="uppercase text-xs tracking-widest text-zinc-500 mb-2">Headquarters</div>
+                            <div class="text-lg">8275 S. Eastern Ave. | Las Vegas, NV 891231</div>
+                        </div>
+                        <div>
+                            <p class="text-sm text-zinc-400">Email: privacy@teakcapinc.com<br>Phone: 702-949-0464</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-6" id="contact-form">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <input type="text" placeholder="First Name" class="bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-2xl px-6 py-4 outline-none">
+                        <input type="text" placeholder="Last Name" class="bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-2xl px-6 py-4 outline-none">
+                    </div>
+                    <input type="email" placeholder="Business Email" class="w-full bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-2xl px-6 py-4 outline-none">
+                    <textarea placeholder="Tell us about your opportunity..." rows="6" class="w-full bg-zinc-950 border border-zinc-700 focus:border-amber-400 rounded-2xl px-6 py-4 outline-none"></textarea>
+                    <button type="submit" class="w-full bg-amber-400 hover:bg-amber-300 text-zinc-950 font-semibold py-5 rounded-2xl text-lg transition">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black p-16 border-t border-zinc-800">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-sm">
+            <div>
+                <h5 class="heading-font text-lg mb-4">Company</h5>
+                <ul class="space-y-2">
+                    <li><a href="index.html#about" class="hover:text-amber-400">About</a></li>
+                    <li><a href="index.html#services" class="hover:text-amber-400">Services</a></li>
+                    <li><a href="index.html#approach" class="hover:text-amber-400">Approach</a></li>
+                    <li><a href="index.html#contact" class="hover:text-amber-400">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="heading-font text-lg mb-4">Services</h5>
+                <ul class="space-y-2">
+                    <li><a href="monetization.html" class="hover:text-amber-400">Monetization</a></li>
+                    <li><a href="project-financing.html" class="hover:text-amber-400">Project Financing</a></li>
+                    <li><a href="credit-enhancement-engineering.html" class="hover:text-amber-400">Credit Enhancement</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="heading-font text-lg mb-4">Legal</h5>
+                <ul class="space-y-2">
+                    <li><a href="privacy.html" class="hover:text-amber-400">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Terms of Use</a></li>
+                    <li><a href="#" class="hover:text-amber-400">Important Disclosures</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-xs text-zinc-500 mt-10">
+            <p>© 2026 TEAK Capital, Inc. All Rights Reserved.</p>
+            <p class="mt-2">This website is for informational purposes only and does not constitute investment advice.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
